@@ -1,0 +1,6 @@
+graphene==3.4.3
+fastapi==0.133.1
+starlette-graphene==0.4.0
+uvicorn==0.41.0
+pymongo==4.16.0
+dnspython==2.8.0
